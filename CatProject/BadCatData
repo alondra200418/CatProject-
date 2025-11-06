@@ -1,0 +1,8 @@
+Breed ID: 91
+Name: TestBad
+Origin: Errorland
+Average Weight in Kg: ABC // <--- INTENTIONAL ERROR: NOT A DOUBLE
+Average Life Span in Years: 1
+Hypoallergenic: false
+Description: Bad data for testing
+Energy Level: 1

@@ -1,0 +1,179 @@
+Breed ID: 01
+Name: Siamese
+Origin: Thailand
+Average Weight in Kg: 4.25
+Average Life Span in Years: 17
+Hypoallergenic: false
+Description: Siamese Cats are an athletic breed known for their blue almond shaped eyes. Highly intelligent, social, and vocal, like to form strong bonds with their human companions.
+Energy Level: 4
+
+Breed ID: 02
+Name: British Shorthair
+Origin: Great Britain
+Average Weight in Kg: 6.0
+Average Life Span in Years: 16
+Hypoallergenic: false
+Description: British Shorthairs have chubby cheeks, are famous for blue with orange-amber eyes. They are calm, easygoing, affectionate, and loyal companions who enjoy being near their owner.
+Energy Level: 2
+
+Breed ID: 03
+Name: Maine Coon
+Origin: Maine, US
+Average Weight in Kg: 15
+Average Life Span in Years: 13
+Hypoallergenic: false
+Description: Maine Coons are large and known for their thick water resistant coat and large tufted ears. They are amiable, intelligent, playful, and described as 'Gentle Giants'.
+Energy Level: 4
+
+Breed ID: 04
+Name: Persian
+Origin: Iran
+Average Weight in Kg: 9.5
+Average Life Span in Years: 13
+Hypoallergenic: false
+Description: Persian Cats are known for their large eyes, and round faces. They require daily grooming to prevent tangles and can be prone to certain health issues like PKD. They are loyal, affectionate companions, but need regular cleaning due to facial structure and consistent grooming routine.
+Energy Level: 1
+
+Breed ID: 05
+Name: Ragdoll
+Origin: Riverside, California
+Average Weight in Kg: 6.5
+Average Life Span in Years: 14
+Hypoallergenic: false
+Description: Ragdoll cats are large affectionate domestic cats with distinctive blue eyes, a semi-long, silky coat, and a tendency to become limp and relaxed when picked up, hence their name. Known to be gentle, docile temperament and often described as 'puppy-like' companions that are intelligent, trainable, and enjoy human interaction.
+Energy Level: 3
+
+Breed ID: 06
+Name: Sphynx
+Origin: Toronto, Canada
+Average Weight in Kg: 10.0
+Average Life Span in Years: 11
+Hypoallergenic: true
+Description: Sphynx cats are hairless with wrinkled skin and warm, muscular body, often described as having 'peach-fuzz' coating. They are wise, highly intelligent, social, energetic, and attention seekers, with a vocal and affectionate nature.
+Energy Level: 4
+
+Breed ID: 07
+Name: Abyssinian
+Origin: Southeast Asia and coast of Indian Ocean
+Average Weight in Kg: 4.05
+Average Life Span in Years: 12
+Hypoallergenic: true
+Description: Abyssinian cats are active, intelligent and playful. They are medium-sized, known for their ticked coat with alternating bands of light and dark colors on each shaft, which create a shimmering effect.
+Energy Level: 5
+
+Breed ID: 08
+Name: American Shorthair
+Origin: Europe
+Average Weight in Kg: 5.2
+Average Life Span in Years: 17
+Hypoallergenic: false
+Description: American Shorthairs are strong to medium large muscular cats with a short, dense coat. Gentle, affectionate, independent, intelligent, playful, and sociable.
+Energy Level: 3
+
+Breed ID: 09
+Name: Burmese
+Origin: Burma and Thailand
+Average Weight in Kg: 5.0
+Average Life Span in Years: 13
+Hypoallergenic: false
+Description: Burmese cats are compact, muscular cats covered by short, fine, glossy coat. Sweet, curious, affectionate, often described as dog-like devotion.
+Energy Level: 5
+
+Breed ID: 10
+Name: Birman
+Origin: Burma and France
+Average Weight in Kg: 5.5
+Average Life Span in Years: 14
+Hypoallergenic: false
+Description: Birman cats are medium-large, muscular color point cats with semi-long, silky coats, deep blue eyes, and distinctive white 'gloves' on all four paws. Affectionate, intelligent, and patient.
+Energy Level: 3
+
+Breed ID: 11
+Name: Scottish Fold
+Origin: Scotland
+Average Weight in Kg: 4.35
+Average Life Span in Years: 14
+Hypoallergenic: false
+Description: Scottish Folds are medium-sized, gentle, and affectionate cats with distinctively folded ears and round faces, giving a 'smiling' or owl-like appearance. Calm, people-oriented, friendly.
+Energy Level: 2
+
+Breed ID: 12
+Name: Siberian
+Origin: Russia
+Average Weight in Kg: 6.5
+Average Life Span in Years: 13
+Hypoallergenic: true
+Description: Siberian cats are large, powerfully built, semi-longhaired cats with dense, triple-layered coats. Gentle, affectionate, and playful temperament.
+Energy Level: 3
+
+Breed ID: 13
+Name: Munchkin
+Origin: Louisiana, US
+Average Weight in Kg: 2.95
+Average Life Span in Years: 13
+Hypoallergenic: false
+Description: Munchkin cats are characterized by their naturally short legs, but normal-sized bodies. Sweet, outgoing, and playful.
+Energy Level: 4
+
+Breed ID: 14
+Name: Balinese
+Origin: United States
+Average Weight in Kg: 4.5
+Average Life Span in Years: 20
+Hypoallergenic: true
+Description: Balinese cats are affectionate, intelligent, active, and vocal. Elegant and slender with long silky tails and sapphire-blue eyes.
+Energy Level: 4
+
+Breed ID: 15
+Name: Egyptian Mau
+Origin: Egypt
+Average Weight in Kg: 3.85
+Average Life Span in Years: 14
+Hypoallergenic: true
+Description: Egyptian Maus are medium-sized athletic cats known for their spotted coat and 'mascara' line around eyes. Active, intelligent, loyal, and sometimes shy.
+Energy Level: 4
+
+Breed ID: 16
+Name: Ragamuffin
+Origin: California, US
+Average Weight in Kg: 6.75
+Average Life Span in Years: 14
+Hypoallergenic: false
+Description: Ragamuffin cats are docile and affectionate, large and muscular with thick, medium-long coats. Known as 'lap cats', friendly and tolerant.
+Energy Level: 2
+
+Breed ID: 17
+Name: Cornish Rex
+Origin: UK, England, Cornwall
+Average Weight in Kg: 3.6
+Average Life Span in Years: 17
+Hypoallergenic: true
+Description: Cornish Rex cats have short, soft wavy coats without guard hairs. Intelligent, active, sociable, with playful antics throughout life.
+Energy Level: 5
+
+Breed ID: 18
+Name: Turkish Angora
+Origin: Turkey
+Average Weight in Kg: 3.75
+Average Life Span in Years: 15
+Hypoallergenic: true
+Description: Turkish Angoras are graceful, athletic, with silky medium-length coats. Highly intelligent, playful, affectionate, and independent.
+Energy Level: 4
+
+Breed ID: 19
+Name: Bombay
+Origin: US and Thailand
+Average Weight in Kg: 3.75
+Average Life Span in Years: 15
+Hypoallergenic: true
+Description: Bombay cats are medium-sized, muscular, with glossy black coats and expressive copper or golden eyes. Friendly, intelligent, affectionate, playful.
+Energy Level: 4
+
+Breed ID: 20
+Name: Tonkinese
+Origin: US and Canada
+Average Weight in Kg: 4
+Average Life Span in Years: 15
+Hypoallergenic: true
+Description: Tonkinese cats are medium-sized, muscular with short silky coats and striking aqua eyes. Social, intelligent, and active.
+Energy Level: 4
